@@ -1,1 +1,0 @@
-Discontinue the highest score flag and restore the form to be processed on the program side

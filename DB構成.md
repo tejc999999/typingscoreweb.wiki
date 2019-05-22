@@ -30,7 +30,7 @@
         <th>username</th><td>〇</td><td>文字列</td><td>ユーザ名</td>
     </tr>
     <tr>
-        <th>password</th><td>〇</td><td>文字列</td><td>パスワード</td>
+        <th>password</th><td></td><td>文字列</td><td>パスワード</td>
     </tr>
     <tr>
         <th>loginfailurecnt</th><td></td><td>数値</td><td>ログイン失敗回数</td>

@@ -1,4 +1,4 @@
-<2>■H2DB</h2>
+<h2>■H2DB</h2>
 <table class="wikitable">
     <caption>Score</caption>
     <tr>

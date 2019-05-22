@@ -42,4 +42,59 @@
         <th>role</th><td></td><td>文字列</td><td>権限（ROLE_ADMINまたはROLE_USER）</td>
     </tr>
 </table>
-■IBM Cloudant
+<h2>■IBM Cloudant</h2>
+<table class="wikitable">
+    <caption>scoredb</caption>
+    <tr>
+        <th>列名</th><th>内容</th>
+    </tr>
+    <tr>
+        <th>_id</th><td>キー値</td>
+    </tr>
+    <tr>
+        <th>_rev</th><td>リビジョン情報</td>
+    </tr>
+    <tr>
+        <th>username</th><td>ユーザ名</td>
+    </tr>
+    <tr>
+        <th>committime</th><td>登録日時</td>
+    </tr>
+    <tr>
+        <th>inputtime</th><td>入力時間（秒）</td>
+    </tr>
+    <tr>
+        <th>misstype</th><td>ミスタイプ数</td>
+    </tr>
+    <tr>
+        <th>point</th><td>スコア</td>
+    </tr>
+</table>
+
+<table class="wikitable">
+    <caption>userdb</caption>
+    <tr>
+        <th>列名</th><th>内容</th>
+    </tr>
+    <tr>
+        <th>_id</th><td>キー値</td>
+    </tr>
+    <tr>
+        <th>_rev</th><td>リビジョン情報</td>
+    </tr>
+    <tr>
+        <th>username</th><td>ユーザ名</td>
+    </tr>
+    <tr>
+        <th>password</th><td>パスワード</td>
+    </tr>
+    <tr>
+        <th>loginfailurecnt</th><td>ログイン失敗回数</td>
+    </tr>
+    <tr>
+        <th>role</th><td>権限（ROLE_ADMINまたはROLE_USER）</td>
+    </tr>
+    <tr>
+        <th>accountNonLocked</th><td>非ロック情報</td>
+    </tr>
+</table>

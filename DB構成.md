@@ -1,14 +1,23 @@
 ■H2DB
 <table class="wikitable">
-    <caption>表のタイトル</caption>
+    <caption>Score</caption>
     <tr>
-        <th>見出し0</th><th>列見出しA</th><th>列見出しB</th><th>列見出しC</th>
+        <th>列名</th><th>主キー</th><th>データ型</th><th>内容</th>
     </tr>
     <tr>
-        <th>行見出し1</th><td>セル1A</td><td>セル1B</td><td>セル1C</td>
+        <th>username</th><td>〇</td><td>文字列</td><td>セル1C</td>
     </tr>
     <tr>
-        <th>行見出し2</th><td>セル2A</td><td>セル2B</td><td>セル2C</td>
+        <th>committime</th><td>〇</td><td>日付</td><td>セル2C</td>
+    </tr>
+    <tr>
+        <th>inputtime</th><td></td><td>数値</td><td>入力時間（秒）</td>
+    </tr>
+    <tr>
+        <th>misstype</th><td></td><td>数値</td><td>ミスタイプ数</td>
+    </tr>
+    <tr>
+        <th>point</th><td></td><td>数値</td><td>スコア</td>
     </tr>
 </table>
 ■IBM Cloudant

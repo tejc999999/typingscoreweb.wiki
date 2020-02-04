@@ -8,6 +8,12 @@
         <th>username</th><td>〇</td><td>文字列</td><td>ユーザ名</td>
     </tr>
     <tr>
+        <th>usernamedepartment</th><td></td><td>文字列</td><td>ユーザ名から分割した学科名</td>
+    </tr>
+    <tr>
+        <th>usernamesplit</th><td></td><td>文字列</td><td>ユーザ名から分割した名前</td>
+    </tr>
+    <tr>
         <th>committime</th><td>〇</td><td>日付</td><td>登録日時</td>
     </tr>
     <tr>
@@ -18,6 +24,9 @@
     </tr>
     <tr>
         <th>point</th><td></td><td>数値</td><td>スコア</td>
+    </tr>
+    <tr>
+        <th>gamecode</th><td></td><td>文字列</td><td>ゲーム区分</td>
     </tr>
 </table>
 

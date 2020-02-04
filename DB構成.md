@@ -8,13 +8,13 @@
         <th>username</th><td>〇</td><td>文字列</td><td>ユーザ名</td>
     </tr>
     <tr>
+        <th>committime</th><td>〇</td><td>日付</td><td>登録日時</td>
+    </tr>
+    <tr>
         <th>usernamedepartment</th><td></td><td>文字列</td><td>ユーザ名から分割した学科名</td>
     </tr>
     <tr>
         <th>usernamesplit</th><td></td><td>文字列</td><td>ユーザ名から分割した名前</td>
-    </tr>
-    <tr>
-        <th>committime</th><td>〇</td><td>日付</td><td>登録日時</td>
     </tr>
     <tr>
         <th>inputtime</th><td></td><td>数値</td><td>入力時間（秒）</td>
@@ -65,6 +65,12 @@
     </tr>
     <tr>
         <th>username</th><td>ユーザ名</td>
+    </tr>
+    <tr>
+        <th>usernamedepartment</th><td></td><td>ユーザ名から分割した学科名</td>
+    </tr>
+    <tr>
+        <th>usernamesplit</th><td></td><td>ユーザ名から分割した名前</td>
     </tr>
     <tr>
         <th>committime</th><td>登録日時</td>

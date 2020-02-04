@@ -67,10 +67,10 @@
         <th>username</th><td>ユーザ名</td>
     </tr>
     <tr>
-        <th>usernamedepartment</th><td></td><td>ユーザ名から分割した学科名</td>
+        <th>usernamedepartment</th><td>ユーザ名から分割した学科名</td>
     </tr>
     <tr>
-        <th>usernamesplit</th><td></td><td>ユーザ名から分割した名前</td>
+        <th>usernamesplit</th><td>ユーザ名から分割した名前</td>
     </tr>
     <tr>
         <th>committime</th><td>登録日時</td>
